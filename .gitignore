@@ -18,6 +18,6 @@ application-local.properties
 Thumbs.db
 
 # Media test files
-*.mp3
-*.mp4
-uploads/
+# *.mp3
+# *.mp4
+# uploads/
