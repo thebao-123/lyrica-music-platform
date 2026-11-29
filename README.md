@@ -2,7 +2,7 @@
 
 Web nghe nhạc J-Pop cá nhân tích hợp phụ đề karaoke đồng bộ theo nhịp hát với 4 lớp hiển thị (**Kanji**, **Furigana**, **Romaji**, **Tiếng Việt**), cho phép tự chỉnh sửa lời dịch trực tiếp và dùng AI (Gemini) để trợ giúp dịch thuật, canh mốc thời gian khi đăng bài mới.
 
-Hiện tại chỉ mới hỗ trợ dịch tiếng Nhật sang tiếng Việt là chủ yếu
+Hiện tại chỉ mới hỗ trợ dịch tiếng Nhật sang tiếng Việt là chủ yếu.
 
 ---
 
